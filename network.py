@@ -137,7 +137,7 @@ class Network(object):
     def cost_derivative(self, output_activations, y):
         """Return the vector of partial derivatives \partial C_x /
         \partial a for the output activations."""
-        return (output_activations-y)
+        return (output_activations - y)  # Cross-Entropy
 
 #### Miscellaneous functions
 def sigmoid(z):
